@@ -1,0 +1,197 @@
+{
+  "aesthetic": "starbucks-inspired",
+  "layout_archetype": "horizontal-scroll",
+  "design_reference": "starbucks",
+  "fonts": {
+    "display": {
+      "family": "Sora",
+      "weights": [
+        600,
+        700
+      ]
+    },
+    "body": {
+      "family": "IBM Plex Sans",
+      "weights": [
+        400,
+        500
+      ]
+    }
+  },
+  "tokens": {
+    "colors": {
+      "accent": "#f9ae36",
+      "primary": "#c1272d",
+      "scheme": "light",
+      "secondary": "#f9ae36"
+    },
+    "typography": {
+      "bodyFont": "IBM Plex Sans",
+      "displayFont": "Sora",
+      "fontFamily": "Cairo, Arial, Helvetica, sans-serif",
+      "fontType": "sans-serif"
+    },
+    "radii": {
+      "default": "16px",
+      "full": "9999px",
+      "lg": "1rem",
+      "sm": "0.25rem"
+    },
+    "shadows": {
+      "default": "md (card), lg (header)",
+      "lg": "0 8px 24px rgba(0,0,0,0.2)",
+      "md": "0 4px 12px rgba(0,0,0,0.15)",
+      "sm": "0 1px 3px rgba(0,0,0,0.1)"
+    },
+    "spacing": {
+      "2xl": "6rem",
+      "lg": "2rem",
+      "md": "1rem",
+      "sm": "0.5rem",
+      "xl": "4rem",
+      "xs": "0.25rem"
+    }
+  },
+  "shared_components": [
+    {
+      "name": "Header",
+      "path": "src/components/Header.jsx",
+      "purpose": "Anchor navigation and immediate brand presence, with instant CTA.",
+      "props": []
+    },
+    {
+      "name": "HeroRestaurantIntro",
+      "path": "src/components/HeroRestaurantIntro.jsx",
+      "purpose": "Establish brand identity, dual-language welcome, and drive immediate orders.",
+      "props": []
+    },
+    {
+      "name": "PromoBannerWorldCup2026",
+      "path": "src/components/PromoBannerWorldCup2026.jsx",
+      "purpose": "Promote World Cup 2026 Egypt-themed specials and capture attention.",
+      "props": []
+    },
+    {
+      "name": "MenuHighlightsGrid",
+      "path": "src/components/MenuHighlightsGrid.jsx",
+      "purpose": "Showcase signature fried chicken menu items and encourage selection.",
+      "props": []
+    },
+    {
+      "name": "SpecialOffersSection",
+      "path": "src/components/SpecialOffersSection.jsx",
+      "purpose": "Draw attention to limited-time discounts or bundles.",
+      "props": []
+    },
+    {
+      "name": "AboutAndFeatures",
+      "path": "src/components/AboutAndFeatures.jsx",
+      "purpose": "Build trust and share service features for new customers.",
+      "props": []
+    },
+    {
+      "name": "LocationMapInfo",
+      "path": "src/components/LocationMapInfo.jsx",
+      "purpose": "Give precise physical location and practical info for all order types.",
+      "props": []
+    },
+    {
+      "name": "ReviewsCarousel",
+      "path": "src/components/ReviewsCarousel.jsx",
+      "purpose": "Showcase social proof and high rating to build credibility.",
+      "props": []
+    },
+    {
+      "name": "Footer",
+      "path": "src/components/Footer.jsx",
+      "purpose": "Provide persistent info and navigation for the site.",
+      "props": []
+    }
+  ],
+  "pages": [
+    {
+      "name": "Home",
+      "route": "/",
+      "file": "src/pages/Home.jsx",
+      "uses": [
+        "Header",
+        "HeroRestaurantIntro",
+        "PromoBannerWorldCup2026",
+        "MenuHighlightsGrid",
+        "SpecialOffersSection",
+        "AboutAndFeatures",
+        "LocationMapInfo",
+        "ReviewsCarousel",
+        "Footer"
+      ],
+      "layout_plan": [
+        {
+          "section": "hero",
+          "composition": "Bold left-aligned headline with a teaser of a horizontally-scrolling gallery peeking in beneath."
+        },
+        {
+          "section": "h-scroll",
+          "composition": "A horizontally-scrolling row of cards (products / cases / steps) with scroll-snap, inside the vertical page."
+        },
+        {
+          "section": "detail",
+          "composition": "A 50/50 split feature row expanding on the most important item."
+        },
+        {
+          "section": "stats",
+          "composition": "Stat band with large numerals."
+        },
+        {
+          "section": "cta",
+          "composition": "Full-width CTA band."
+        }
+      ]
+    }
+  ],
+  "nav_links": [
+    {
+      "label": "Menu",
+      "route": "#menu"
+    },
+    {
+      "label": "Offers",
+      "route": "#offers"
+    },
+    {
+      "label": "About",
+      "route": "#about"
+    },
+    {
+      "label": "Reviews",
+      "route": "#reviews"
+    },
+    {
+      "label": "Order Now",
+      "route": "#order"
+    }
+  ],
+  "footer_links": [
+    {
+      "label": "Menu",
+      "route": "#menu"
+    },
+    {
+      "label": "Offers",
+      "route": "#offers"
+    },
+    {
+      "label": "About",
+      "route": "#about"
+    },
+    {
+      "label": "Reviews",
+      "route": "#reviews"
+    },
+    {
+      "label": "Order Now",
+      "route": "#order"
+    }
+  ],
+  "auth_pattern": "none",
+  "notes": "TYPOGRAPHY: display font \"Sora\" for headings/hero, body font \"IBM Plex Sans\" for body/labels — load both from Google Fonts via a \u003clink\u003e in index.html and apply with Tailwind arbitrary classes (font-['Sora'] / font-['IBM Plex Sans']). Do NOT substitute DM Serif Display or a generic system font.\n\nDesign DNA: Warm, bold, and inviting. Egyptian fried chicken motif with gold and deep red base; playful yet premium. Large, friendly sans-serif headings in both Arabic and English. Card layouts with strong photo focus, spaced sections. CTAs and promo badges in vivid red/gold. Rounded corners, drop shadows for menu/offer cards. Icons paired with text for services. Subtle pattern accents (e.g., hint of arabesque or faint lines).. Animation: smooth fade/slide in on scroll, card hover scale, carousel transitions. Interaction: button ripple, button hover shift, banner dismiss animation, smooth anchor scroll. Color scheme: light.\n\nLAYOUT ARCHETYPE: horizontal-scroll — build each page from its layout_plan; do NOT collapse into a centered hero followed by a uniform 3-card grid and footer. A card grid, if used, is at most ONE section among differently-composed sections.\n\nREFERENCE DESIGN SYSTEM: starbucks — this is THIS project's design system. USE its palette (tokens.colors above are taken from it) and its font stacks. DISTILL its component treatments (buttons, cards, nav), type scale + tracking, spacing rhythm, and depth/shadow system, and match its level of polish. Do NOT fall back to generic defaults (raw Tailwind gray text, #3B82F6 blue, system fonts) or invent an unrelated purple/dark theme. Brief follows:\n\n# Design System Inspired by Starbucks\n\n## 1. Visual Theme \u0026 Atmosphere\n\nStarbucks' design system is a **warm, confident retail flagship** wearing the green of their storefront apron across every surface. The canvas alternates between a neutral-warm cream (`#f2f0eb`) and a ceramic off-white (`#edebe9`) — colors that reference actual store materials: the paper napkins, the café walls, the wood finishes — while the signature **Starbucks Green** (`#006241`) anchors the brand moment on hero bands, CTAs, and the Rewards experience. The greens come in four calibrated shades (Starbucks, Accent, House, Uplift) each mapped to a specific surface role, and gold (`#cba258`) appears only around Rewards-status ceremony — not as a general accent.\n\nTypography carries most of the brand voice. The proprietary **SoDoSans** typeface (custom to Starbucks) sits across nearly every surface with a tight `-0.16px` letter-spacing — it reads confident and friendly rather than fashion-magazine severe. What's unusual: the Rewards page switches to a warm serif (`\"Lander Tall\", \"Iowan Old Style\", Georgia`) for specific headline moments, subtly echoing the nostalgic feel of a coffeehouse chalkboard. And the Careers pages use a handwritten script (`\"Kalam\", \"Comic Sans MS\", cursive`) for personal cup-name touches. Three typefaces, three contexts — the system is disciplined about when each appears.\n\nThe surfaces breathe through rounded geometry. Every button is a 50px full-pill. Cards take a 12px rounded-rectangle. The \"Frap\" floating CTA — a 56px circular order button in Green Accent (`#00754A`) — is the product's signature depth move: it floats bottom-right with a layered shadow stack (`0 0 6px rgba(0,0,0,0.24)` base + `0 8px 12px rgba(0,0,0,0.14)` ambient) and compresses via `scale(0.95)` on press. Elevations are otherwise restrained — card shadows stay at a whispered `0.14/0.24` alpha, global nav gets a quiet three-layer shadow stack. The whole system feels like clean café signage: legible, warm, and never shouting.\n\n**Key Characteristics:**\n- Four-tier green brand system (Starbucks / Accent / House / Uplift) each mapped to a distinct surface role — not a single \"brand green\"\n- Gold reserved for Rewards-status moments only; never a general-purpose accent\n- Warm-neutral canvas (`#f2f0eb` / `#edebe9`) instead of cold white — references café materials\n- Custom proprietary typeface (SoDoSans) with tight `-0.16px` letter-spacing as the universal voice\n- Context-specific type switches: serif (Lander Tall) for Rewards, script (Kalam) for Careers cup-names\n- Full-pill buttons (`50px` radius) universal, `scale(0.95)` active press the signature micro-interaction\n- Floating \"Frap\" circular CTA (`56px`, Green Accent fill, layered shadow stack) — the product's signature elevation element\n- Gift-card surfaces designed as **photographed physical product** — every card is a distinct illustrated photograph rather than a generated graphic\n- 12px card radius + whisper-soft shadows keep content cards flat-plus-hint-of-lift\n- Rem-based spacing scale anchored at 1.6rem (~16px) = `--space-3`, stepping to 6.4rem (~64px)\n\n**Color-block page rhythm:** Cream hero → White content sections → Dark-green (`#1E3932`) feature band with white text → Cream utility zone → Dark-green (`#1E3932`) footer with gold / white text — an espresso-dark bookend around the bright body.\n\n## 2. Color Palette \u0026 Roles\n\n**Source pages analyzed:** homepage, rewards, gift cards, product detail (Pink Energy Drink), product nutrition (Cold Brew).\n\n### Primary\n\n- **Starbucks Green** (`#006241`): The historic brand green. Used on h1 headings, primary section headers on the Rewards page, and as the main brand signal wherever a single dominant color is needed.\n- **Green Accent** (`#00754A`): A slightly brighter, more luminous green. The primary filled-CTA color (\"Explore our afternoon menu\", \"See the spring menu\") and the fill of the floating Frap circular button.\n- **House Green** (`#1E3932`): The deep near-black brand green. Footer surface, feature-band backgrounds, reward-status dark surfaces, and the headline \"Free coffee is just the beginning\" hero band on Rewards.\n- **Green Uplift** (`#2b5148`): A secondary mid-dark green used sparingly on decorative accents and dark-gradient moments.\n- **Green Light** (`#d4e9e2`): A pale mint wash used for form-valid-state tints and light green utility surfaces.\n\n### Secondary \u0026 Accent\n\n- **Gold** (`#cba258`): Reserved almost exclusively for Rewards-status ceremony — Gold-tier callouts, partnership badges (SkyMiles, Bonvoy), and premium-feeling accents. Never a general-purpose brand color.\n- **Gold Light** (`#dfc49d`): Softer gold for background washes on gold-tier sections.\n- **Gold Lightest** (`#faf6ee`): Cream-gold page-surface wash used under partnership sections on the Rewards page — ties the gold accent back into the warm neutral system.\n\n### Surface \u0026 Background\n\n- **White** (`#ffffff`): Primary card and modal surface. Also card fill on gift-card tiles.\n- **Neutral Cool** (`#f9f9f9`): Subtle cool-gray surface used on dropdown menus (\"Account\" dropdown), form-card wraps, and quiet utility containers.\n- **Neutral Warm** (`#f2f0eb`): The warm cream **primary page canvas** for Rewards utility zones and hero bands.\n- **Ceramic** (`#edebe9`): A slightly warmer/darker cream for zone separators, soft page-section washes, and Rewards partnership band.\n- **Black** (`#000000`): Deep ink reserved for the dark top-of-page CTA strip (\"Join now\") and high-contrast top-nav sign-in buttons.\n\n### Neutrals \u0026 Text\n\n- **Text Black** (`rgba(0, 0, 0, 0.87)`): Primary heading and body text color on light surfaces. Not pure black — an 87%-opacity black that reads warmer.\n- **Text Black Soft** (`rgba(0, 0, 0, 0.58)`): Secondary/metadata text on light surfaces.\n- **Text White** (`rgba(255, 255, 255, 1)`): Primary heading/body text on dark green surfaces.\n- **Text White Soft** (`rgba(255, 255, 255, 0.70)`): Secondary text on dark-green surfaces — footer link descriptions, caption text.\n- **Rewards Green** (`#33433d`): A dedicated muted slate-green used only on Rewards-page text blocks — a slightly \"dustier\" reading color than Text Black that signals \"reward surface\" without using full Starbucks Green.\n\n### Semantic \u0026 Accent\n\n- **Red** (`#c82014`): Error and destructive state (form invalid, destructive actions).\n- **Yellow** (`#fbbc05`): Warning state, legacy brand touch.\n- **Green Light** (`#d4e9e2` at 33% opacity = `hsl(160 32% 87% / 33%)`): Form valid-field tint background.\n- **Red Tint** (`hsl(4 82% 43% / 5%)`): Invalid-field tint on forms.\n\n### Black / White Alpha Ladders\n\nTwo parallel translucent scales for overlay and secondary-text use:\n- `rgba(0,0,0,0.06)` through `rgba(0,0,0,0.90)` in 10% steps — for dark overlays on light surfaces\n- `rgba(255,255,255,0.10)` through `rgba(255,255,255,0.90)` in 10% steps — for light overlays on dark surfaces\n\n### Gradient System\n\nNo structural gra\n…(brief truncated)\n"
+}

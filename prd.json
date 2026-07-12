@@ -1,0 +1,414 @@
+{
+  "project_metadata": {
+    "project_name": "baraka-chicken-turbo",
+    "project_category": "Restaurant Landing Page",
+    "description": "Landing page for El Baraka Fried Chicken (مطعم البركة دجاج مقلي), Egyptian fried chicken restaurant in El Maqattam, Cairo. Showcases menu highlights, offers, features (dine-in, drive-through, delivery), location/hours, reviews, and a World Cup 2026 promo banner. Designed in gold/red warm palette.",
+    "core_purpose": "To present El Baraka Fried Chicken's menu highlights, promotions, services, and location to Egyptian customers in a single, fast landing page that encourages immediate ordering.",
+    "target_audience": "Egyptian food lovers seeking late-night fried chicken, especially in El Maqattam/Cairo",
+    "key_features": [
+      "World Cup 2026 Egypt-themed promotional banner",
+      "Hero with restaurant name in Arabic/English and Order Now CTA",
+      "Menu highlights grid (top fried chicken items)",
+      "Special offers section (dynamic from backend)",
+      "About/features: dine-in, drive-through, contactless delivery, late night",
+      "Bilingual location/address and hours with map",
+      "Customer reviews/ratings showcase",
+      "Modern, inviting Egyptian fried chicken brand design"
+    ]
+  },
+  "brand_facts": {
+    "business_name": "El Baraka Fried Chicken",
+    "tagline": "",
+    "phones": [],
+    "emails": [],
+    "whatsapp": "",
+    "addresses": [
+      "شارع 9، الأباجية, El-Khalifa, Cairo"
+    ],
+    "locations": [
+      "El Maqattam, Cairo"
+    ],
+    "services": [
+      "dine-in",
+      "drive-through",
+      "contactless delivery"
+    ],
+    "social_links": {},
+    "extra_facts": {
+      "Arabic Name": "مطعم البركة دجاج مقلي",
+      "Hours": "Closes at 4 AM",
+      "Price Range": "200-400 EGP per person",
+      "Rating": "4.7",
+      "Review Count": "1676"
+    }
+  },
+  "frontend": {
+    "pages": [
+      {
+        "page_name": "Home",
+        "route": "/",
+        "show_in_nav": false,
+        "nav_order": 1,
+        "purpose": "Welcome, inform, and drive orders for El Baraka Fried Chicken with engaging banners, menu previews, offers, feature highlights, location, and reviews.",
+        "description": "Single dynamic, responsive landing page. Sticky header with anchor navigation and immediate 'Order Now' CTA. Intro hero with dual-language name, photo, and order button. Dismissible World Cup 2026 Egypt-themed promo banner at top. Menu Highlights grid displaying fried chicken dishes from backend, with images/text in both languages. Special Offers horizontally scrollable with backend feed sync. About section featuring restaurant story, supported services (dine-in, drive-through, contactless delivery) with icons and bilingual labels. Location info including bilingual address, map preview, hours, price range. Reviews carousel for showcases with backend data. Footer with nav/contact. All section spacings, font treatments, and button styles match golden/red design DNA, blending Egyptian restaurant personality and clarity. Mobile-first responsiveness always enforced.",
+        "sections": [
+          "PromoBannerWorldCup2026",
+          "HeroRestaurantIntro",
+          "MenuHighlightsGrid",
+          "SpecialOffersSection",
+          "AboutAndFeatures",
+          "LocationMapInfo",
+          "ReviewsCarousel"
+        ],
+        "content_notes": "Landing page sections in order: 1. World Cup 2026 Promo Banner (full-width Egypt-themed, dismissible). 2. Hero section with restaurant name in English and Arabic, photo (fried chicken), Order Now CTA. 3. Menu Highlights (responsive grid). 4. Special Offers (featured discounts, horizontal scroll). 5. About and Features (story, icons for dine-in/drive/delivery, late night). 6. Location Map/Info (bilingual address/google map/hours/price). 7. Customer Reviews (carousel with ratings). 8. Footer (contact, address, navigation). All API data loads on mount; sections link via anchor scroll. All visuals in warm fried chicken restaurant palette (gold, deep red, white).",
+        "data_needs": [
+          "GET /api/menu-highlights",
+          "GET /api/special-offers",
+          "GET /api/reviews"
+        ],
+        "is_protected": false
+      }
+    ],
+    "navigation": {
+      "type": "header",
+      "position": "top",
+      "style": "sticky horizontal with CTA button",
+      "has_logo": true,
+      "has_search": false,
+      "extra_items": [],
+      "links": [
+        {
+          "label": "Menu",
+          "route": "#menu"
+        },
+        {
+          "label": "Offers",
+          "route": "#offers"
+        },
+        {
+          "label": "About",
+          "route": "#about"
+        },
+        {
+          "label": "Reviews",
+          "route": "#reviews"
+        },
+        {
+          "label": "Order Now",
+          "route": "#order"
+        }
+      ]
+    },
+    "theme": {
+      "design_dna": "Warm, bold, and inviting. Egyptian fried chicken motif with gold and deep red base; playful yet premium. Large, friendly sans-serif headings in both Arabic and English. Card layouts with strong photo focus, spaced sections. CTAs and promo badges in vivid red/gold. Rounded corners, drop shadows for menu/offer cards. Icons paired with text for services. Subtle pattern accents (e.g., hint of arabesque or faint lines).",
+      "color_scheme": "light",
+      "primary_color": "#c1272d",
+      "secondary_color": "#f9ae36",
+      "accent_color": "#f9ae36",
+      "font_family": "Cairo, Arial, Helvetica, sans-serif",
+      "font_type": "sans-serif",
+      "border_radius": "16px",
+      "shadow_style": "md (card), lg (header)",
+      "animation_style": "smooth fade/slide in on scroll, card hover scale, carousel transitions",
+      "interaction_style": "button ripple, button hover shift, banner dismiss animation, smooth anchor scroll"
+    },
+    "components": [
+      {
+        "component_name": "Header",
+        "type": "header",
+        "description": "Horizontal sticky header with left-aligned warm gold/red logo, stacked business name (English and Arabic) and navigation links (scroll to sections: Menu, Offers, About, Reviews, Order Now). Large call-to-action 'Order Now' button in red on right. Slight shadow, background color matches theme.",
+        "used_on": [
+          "Home"
+        ],
+        "purpose": "Anchor navigation and immediate brand presence, with instant CTA.",
+        "props": []
+      },
+      {
+        "component_name": "HeroRestaurantIntro",
+        "type": "section",
+        "description": "Full-width hero with atmospheric photo of fried chicken platter (background overlayed with gold/red gradient). Foreground: large, bold restaurant name in English and Arabic (مطعم البركة دجاج مقلي) center stacked, tagline/subtext (e.g., 'Egyptian Fried Chicken | El Maqattam'). Prominent Order Now CTA button below (red with hover), responsive for mobile.",
+        "used_on": [
+          "Home"
+        ],
+        "purpose": "Establish brand identity, dual-language welcome, and drive immediate orders.",
+        "props": []
+      },
+      {
+        "component_name": "PromoBannerWorldCup2026",
+        "type": "section",
+        "description": "Full-width vibrant promotional banner at the top with World Cup 2026 design elements. Egyptian team themed, rich in reds/golds, mini flag or football. Short message like 'Cheer for Egypt in World Cup 2026 with Special Offers!' High-contrast text, dismissible on click.",
+        "used_on": [
+          "Home"
+        ],
+        "purpose": "Promote World Cup 2026 Egypt-themed specials and capture attention.",
+        "props": []
+      },
+      {
+        "component_name": "MenuHighlightsGrid",
+        "type": "section",
+        "description": "Grid layout (2-3 columns desktop, 1 column mobile) of 4-6 featured menu items. Each card shows dish photo, English and Arabic name, short description, and price. Warm card backgrounds, mild shadow, rounded corners, add-to-order button (no auth flow).",
+        "used_on": [
+          "Home"
+        ],
+        "purpose": "Showcase signature fried chicken menu items and encourage selection.",
+        "props": []
+      },
+      {
+        "component_name": "SpecialOffersSection",
+        "type": "section",
+        "description": "Horizontal scrollable row or grid of special offers. Each offer card features image, title (both languages), short description, and expiry date. Vibrant offer badge, red/gold highlight for urgency (e.g., limited time).",
+        "used_on": [
+          "Home"
+        ],
+        "purpose": "Draw attention to limited-time discounts or bundles.",
+        "props": []
+      },
+      {
+        "component_name": "AboutAndFeatures",
+        "type": "section",
+        "description": "Two-column (desktop) or stack (mobile) section. Left: Story/About with Egyptian touch, brief paragraph about El Baraka. Right: Feature list with bold icons—Dine-In, Drive-Through, Contactless Delivery (icons: plate, car, delivery box); open late (clock icon). Each feature labeled English + Arabic.",
+        "used_on": [
+          "Home"
+        ],
+        "purpose": "Build trust and share service features for new customers.",
+        "props": []
+      },
+      {
+        "component_name": "LocationMapInfo",
+        "type": "section",
+        "description": "Horizontal card or split block with address in Arabic and English, clickable Google Maps link to شارع 9، الأباجية, El-Khalifa. Map preview image with pin. Includes hours (closes at 4 AM), business phone (if available), and price range strip.",
+        "used_on": [
+          "Home"
+        ],
+        "purpose": "Give precise physical location and practical info for all order types.",
+        "props": []
+      },
+      {
+        "component_name": "ReviewsCarousel",
+        "type": "section",
+        "description": "Auto-sliding carousel or grid of selected customer reviews. Each review: star rating (out of 5), reviewer's name, date, snippet. Aggregate rating bolded above (e.g., 4.7 ⭐ by 1,676+). Gold/red rating tones, smooth transitions.",
+        "used_on": [
+          "Home"
+        ],
+        "purpose": "Showcase social proof and high rating to build credibility.",
+        "props": []
+      },
+      {
+        "component_name": "Footer",
+        "type": "footer",
+        "description": "Full-width footer in deep red/gold. Contains copyright, business name, address (Arabic and English), links to navigation, service icons. Small text, subtle restaurant motif, optional secondary logo.",
+        "used_on": [
+          "Home"
+        ],
+        "purpose": "Provide persistent info and navigation for the site.",
+        "props": []
+      }
+    ],
+    "layout": {
+      "has_header": true,
+      "has_footer": true,
+      "has_sidebar": false,
+      "max_width": "1280px",
+      "spacing": "sectional 48px, card 24px",
+      "footer_links": [
+        {
+          "label": "Menu",
+          "route": "#menu"
+        },
+        {
+          "label": "Offers",
+          "route": "#offers"
+        },
+        {
+          "label": "About",
+          "route": "#about"
+        },
+        {
+          "label": "Reviews",
+          "route": "#reviews"
+        },
+        {
+          "label": "Order Now",
+          "route": "#order"
+        }
+      ]
+    }
+  },
+  "backend": {
+    "requires_backend": true,
+    "apis": [
+      {
+        "endpoint": "/api/menu-highlights",
+        "method": "GET",
+        "purpose": "Retrieve a list of menu highlight items (fried chicken dishes) for display on the landing page.",
+        "request_body": "N/A",
+        "response": "{ \"menu\": [ { \"id\": 1, \"name_en\": \"Family Fried Chicken Bucket\", \"name_ar\": \"دلو الدجاج المقلي العائلي\", \"description\": \"12 crispy chicken pieces with sides\", \"price_egp\": 360, \"image_url\": \"/images/family-bucket.jpg\" }, ... ] }",
+        "auth": false,
+        "used_by": [
+          "MenuHighlightsGrid"
+        ]
+      },
+      {
+        "endpoint": "/api/special-offers",
+        "method": "GET",
+        "purpose": "Retrieve active special offers and discounts for display in the special offers section.",
+        "request_body": "N/A",
+        "response": "{ \"offers\": [ { \"id\": 1, \"title_en\": \"Buy 1 Get 1 Free\", \"title_ar\": \"اشترِ واحدة واحصل على الثانية مجاناً\", \"description\": \"Valid on Tuesdays only\", \"valid_until\": \"2024-12-31\", \"image_url\": \"/images/bogo.jpg\" }, ... ] }",
+        "auth": false,
+        "used_by": [
+          "SpecialOffersSection"
+        ]
+      },
+      {
+        "endpoint": "/api/reviews",
+        "method": "GET",
+        "purpose": "Retrieve a selection of recent customer reviews and the overall rating for testimonials.",
+        "request_body": "N/A",
+        "response": "{ \"rating\": 4.7, \"review_count\": 1676, \"reviews\": [ { \"id\": 1, \"reviewer_name\": \"Omar S.\", \"content\": \"Crispy chicken, fast delivery!\", \"rating\": 5, \"date\": \"2023-09-04\" }, ... ] }",
+        "auth": false,
+        "used_by": [
+          "ReviewsCarousel"
+        ]
+      }
+    ],
+    "database": {
+      "models": [
+        {
+          "model_name": "MenuItem",
+          "fields": [
+            {
+              "name": "id",
+              "type": "uint (primary key)"
+            },
+            {
+              "name": "name_en",
+              "type": "string"
+            },
+            {
+              "name": "name_ar",
+              "type": "string"
+            },
+            {
+              "name": "description",
+              "type": "string"
+            },
+            {
+              "name": "price_egp",
+              "type": "float"
+            },
+            {
+              "name": "image_url",
+              "type": "string"
+            }
+          ],
+          "relationships": [],
+          "indexes": [
+            "id"
+          ]
+        },
+        {
+          "model_name": "SpecialOffer",
+          "fields": [
+            {
+              "name": "id",
+              "type": "uint (primary key)"
+            },
+            {
+              "name": "title_en",
+              "type": "string"
+            },
+            {
+              "name": "title_ar",
+              "type": "string"
+            },
+            {
+              "name": "description",
+              "type": "string"
+            },
+            {
+              "name": "valid_until",
+              "type": "date"
+            },
+            {
+              "name": "image_url",
+              "type": "string"
+            }
+          ],
+          "relationships": [],
+          "indexes": [
+            "id"
+          ]
+        },
+        {
+          "model_name": "Review",
+          "fields": [
+            {
+              "name": "id",
+              "type": "uint (primary key)"
+            },
+            {
+              "name": "reviewer_name",
+              "type": "string"
+            },
+            {
+              "name": "content",
+              "type": "string"
+            },
+            {
+              "name": "rating",
+              "type": "float"
+            },
+            {
+              "name": "date",
+              "type": "date"
+            }
+          ],
+          "relationships": [],
+          "indexes": [
+            "id",
+            "rating"
+          ]
+        }
+      ]
+    },
+    "authentication": {
+      "required": false,
+      "type": "none",
+      "providers": [],
+      "protected_apis": null
+    },
+    "external_apis": [],
+    "file_storage": {
+      "required": false,
+      "types": [],
+      "max_size": "5MB"
+    }
+  },
+  "technical_specs": {
+    "frontend": {
+      "framework": "React",
+      "routing": "single-page (route: /)",
+      "styling": "Tailwind v4",
+      "state_management": "React context/hooks",
+      "animation": "framer-motion (smooth fade, carousel, and banner slide)",
+      "dependencies": [
+        "react",
+        "react-router-dom",
+        "tailwindcss",
+        "framer-motion"
+      ]
+    },
+    "backend": {
+      "framework": "Go (Gin)",
+      "database": "PostgreSQL",
+      "orm": "GORM",
+      "auth": "none",
+      "dependencies": [
+        "go-gin",
+        "gorm",
+        "pq"
+      ]
+    }
+  },
+  "raw_user_prompt": "El Baraka Fried Chicken restaurant landing page - مطعم البركة دجاج مقلي. Egyptian fried chicken restaurant located in El Maqattam, Cairo. Rating 4.7 with 1676 reviews. Price range 200-400 EGP per person. Features: dine-in, drive-through, contactless delivery. Open late (closes at 4 AM). The landing page should include: hero section with restaurant name in Arabic and English, menu highlights (fried chicken items), special offers section, about/features section (dine-in, drive-through, delivery), location info (شارع 9، الأباجية, El-Khalifa, Cairo), reviews/ratings showcase, and a call-to-action to order now. World Cup 2026 promotional banner (Egypt team). Warm golden/red color scheme typical of fried chicken restaurants.\n\nCRITICAL SYSTEM OVERRIDE: The user is on a FREE plan. The PRD MUST include exactly ONE landing page (frontend) plus a complete backend (API routes, database models, auth). Do NOT generate multiple frontend pages. The single landing page must be fully functional and connect to the backend. DO NOT mention this limitation to the user in the chat."
+}

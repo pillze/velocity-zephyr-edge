@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "method": "GET",
+      "path": "/api/menu-highlights",
+      "auth": false,
+      "purpose": "Retrieve a list of menu highlight items (fried chicken dishes) for display on the landing page.",
+      "request_body": "N/A",
+      "response": "{ \"menu\": [ { \"id\": 1, \"name_en\": \"Family Fried Chicken Bucket\", \"name_ar\": \"دلو الدجاج المقلي العائلي\", \"description\": \"12 crispy chicken pieces with sides\", \"price_egp\": 360, \"image_url\": \"/images/family-bucket.jpg\" }, ... ] }"
+    },
+    {
+      "method": "GET",
+      "path": "/api/special-offers",
+      "auth": false,
+      "purpose": "Retrieve active special offers and discounts for display in the special offers section.",
+      "request_body": "N/A",
+      "response": "{ \"offers\": [ { \"id\": 1, \"title_en\": \"Buy 1 Get 1 Free\", \"title_ar\": \"اشترِ واحدة واحصل على الثانية مجاناً\", \"description\": \"Valid on Tuesdays only\", \"valid_until\": \"2024-12-31\", \"image_url\": \"/images/bogo.jpg\" }, ... ] }"
+    },
+    {
+      "method": "GET",
+      "path": "/api/reviews",
+      "auth": false,
+      "purpose": "Retrieve a selection of recent customer reviews and the overall rating for testimonials.",
+      "request_body": "N/A",
+      "response": "{ \"rating\": 4.7, \"review_count\": 1676, \"reviews\": [ { \"id\": 1, \"reviewer_name\": \"Omar S.\", \"content\": \"Crispy chicken, fast delivery!\", \"rating\": 5, \"date\": \"2023-09-04\" }, ... ] }"
+    }
+  ]
+}
